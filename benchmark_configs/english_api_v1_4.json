@@ -20,16 +20,12 @@
   "models": [
     {
       "provider": "google",
-      "model": "gemini-3.5-flash-lite",
+      "model": "gemini-helium",
       "judge_contender": true
     },
     {
-      "provider": "xai",
-      "model": "grok-4.6"
-    },
-    {
-      "provider": "xai",
-      "model": "grok-4.7"
+      "provider": "openai",
+      "model": "gpt-6.1-terra"
     }
   ],
   "provider_leaders": [
@@ -89,15 +85,15 @@
     },
     {
       "provider": "xai",
-      "model": "grok-4.3",
-      "answers_label": "xai-grok-4.3-v1_4",
-      "dataset": "data/english/api_evals/generated_api_xai_xai-grok-4.3-v1_4.jsonl"
+      "model": "grok-4.6",
+      "answers_label": "xai-grok-4.6-v1_4",
+      "dataset": "data/english/api_evals/generated_api_xai_xai-grok-4.6-v1_4.jsonl"
     },
     {
       "provider": "xai",
-      "model": "grok-4.5",
-      "answers_label": "xai-grok-4.5-v1_4",
-      "dataset": "data/english/api_evals/generated_api_xai_xai-grok-4.5-v1_4.jsonl"
+      "model": "grok-4.7",
+      "answers_label": "xai-grok-4.7-v1_4",
+      "dataset": "data/english/api_evals/generated_api_xai_xai-grok-4.7-v1_4.jsonl"
     }
   ]
 }
